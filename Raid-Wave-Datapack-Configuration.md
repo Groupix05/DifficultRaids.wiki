@@ -13,7 +13,7 @@ Example: Say I'm creating a Datapack called "Better Difficult Raids". I would st
 ## Creating a JSON
 
 Here's an example of a JSON file:
-```
+```json
 {
   "difficulty": "HERO",
   "values": [
@@ -33,7 +33,7 @@ Let's go through each field and what's going on.
 First, the `difficulty` field sets the target Raid Difficulty for any edits you make in this file. In the example above, the changes are targeting Hero Raids. Valid values are `HERO`, `LEGEND`, `MASTER` and `GRANDMASTER`, for each of the Raid Difficulties.
 
 Next up is the `values` field. This is a list of _raider entry_ objects, containing all the raider types you'd like to make changes for. Each individual _raider entry_ looks like this:
-```
+```json
 {
       "raider_type": "PILLAGER",
       "wave_counts": [0, 4, 3, 3, 4, 5, 5, 3]
@@ -44,7 +44,7 @@ The `raider_type` field is the **Raider ID** that a raider is registered as. Be 
 _**THE RAIDER TYPE IS CASE SENSITIVE**_! Be sure that you are using the correct ID for the raider you are editing, _including the case_. If I had written "pillager" instead of "PILLAGER", then effectively the edit would be completely ignored because no raider is registered under the "pillager" raider type. It won't cause any crashes or issues in-game, but your edit won't be applied.
 
 If you're a mod author, this is the ID (the first parameter) you use when adding your mobs to Raids. The line of code looks similar to:
-```
+```java
 Raid.RaiderType.create("PILLAGER", EntityType.PILLAGER, new int[]{0, 4, 3, 3, 4, 5, 5, 3});
 ```
 If you're a datapack/modpack author, feel free to check out the DifficultRaids registry class [here](https://github.com/Ldawsonm/DifficultRaids/blob/master/src/main/java/com/calculusmaster/difficultraids/raids/RaidEnemyRegistry.java) if the raider you're editing has been implicitly added, or look for the above line of code in the mod's source code. If the mod is not open source, then you'll have to contact the mod author for this information.
@@ -61,7 +61,7 @@ Along those lines, if the list is made to be **shorter** than the wave count (fo
 *   Overflow Mode `REPEAT`: If a raider does not have an entry for the current wave, then it will use the number for the last entry in the list, and spawn that many times.
 
 This may sound complicated! Let's go through an example.
-```
+```json
 {
       "raider_type": "PILLAGER",
       "wave_counts": [0, 4, 3]
@@ -77,7 +77,7 @@ _**ALL JSON FILES**_ in the `data/difficultraids/raids/` directory are considere
 So what's the difference?
 
 **Replacer** files will **replace** the DifficultRaids wave counts for a given difficulty. For example, let's take the example of what DifficultRaids defines for Pillager spawns on Legend difficulty: `[0, 4, 3, 3, 4, 5, 5, 3]`. Given this datapack JSON (registered under `data/difficultraids/raids/hero.json`:
-```
+```json
 {
   "difficulty": "HERO",
   "values": [
@@ -91,7 +91,7 @@ So what's the difference?
 This would completely replace the internal spawn counts given for Pillagers on Legend, and make it `[0, 2]`.
 
 **Modifier** files will _add_ or _subtract_ the input wave counts from the default. This means negative numbers are supported. For example (registered under `data/raids/epicdatapack/hero.json`):
-```
+```json
 {
   "difficulty": "HERO",
   "values": [
