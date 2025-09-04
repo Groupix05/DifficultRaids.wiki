@@ -9,7 +9,7 @@ The names of the individual JSON files can be whatever you want. Ideally, you'd 
 
 Note: If multiple datapacks are loaded, and some files share the same path and JSON name, they will be merged on launch. Merging will cause the file loaded later to overwrite previously-loaded files. This can cause unexpected behavior, so unless you are intending to overwrite another datapack/mod's JSON file, please try to use a unique path for your JSON files.
 
-Example: Say I'm creating a Datapack called "Better Difficult Raids". I would store my JSON edit files in `data/betterdifficultraids/raids/`. An example path for one JSON file could be data/betterdifficultraids/raids/bdr_hero.json.
+Example: Say I'm creating a Datapack called "Better Difficult Raids". I would store my JSON edit files in `data/betterdifficultraids/raids/`. An example path for one JSON file could be `data/betterdifficultraids/raids/bdr_hero.json`.
 ## Creating a JSON
 
 Here's an example of a JSON file:
