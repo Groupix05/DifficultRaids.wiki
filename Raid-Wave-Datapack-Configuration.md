@@ -1,6 +1,6 @@
 DifficultRaids allows you to fully customize Raid waves using Datapacks. This includes what raiders can spawn, what wave they spawn on, how many spawn per wave, and how many waves are in a Raid based on the Level difficulty.
 
-Before jumping into the configuration options: If you're unfamiliar with the basics of datapacks, please check out the [guide on the Minecraft wiki](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack). The rest of this page will focus on the DifficultRaids-specific JSON files, and assumes you know how to create and load datapacks into a Minecraft world already.
+Before jumping into the configuration options: If you're unfamiliar with the basics of datapacks, please check out the [guide on the Minecraft wiki](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack). The rest of this page will focus on the DifficultRaids-specific JSON files, and assumes you know how to create and load datapacks into a Minecraft world already.
 ## Overall JSON Organization
 
 Datapacks must be in a directory following this format: `data/id/raids/`, where `id` can be your datapack's ID, a mod ID, or `difficultraids`. Creating datapacks in the `data/difficultraids/raids` folder vs some other path has a special meaning, which will be touched on later.
