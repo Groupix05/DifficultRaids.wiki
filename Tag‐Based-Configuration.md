@@ -19,7 +19,7 @@ Path: `data/difficultraids/tags/entity_types/necromancer/minion_types_raiddiffic
 
 _This configures what kinds of armor (for each slot) Necromancer minions can spawn with._ `armor` can be replaced with either `boots`, `chestplates`, `helmets`, or `leggings`.
 
-Path: data/difficultraids/tags/items/necromancer/armor_raiddifficulty.
+Path: `data/difficultraids/tags/items/necromancer/armor_raiddifficulty`.
 ## [DifficultRaids] Warrior – Swords
 
 _This configures which swords Warriors can spawn with during Raids._
